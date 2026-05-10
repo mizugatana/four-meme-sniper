@@ -1,3 +1,3 @@
 # four-meme
 
-Four Meme 
+Four Meme Sniper is an open-source 
