@@ -1,3 +1,4 @@
 # SHA-256 checksums for release archives
 
 2b86cfeaf005ce327d81b6900a9435471a9a0df44f37edf184c55c1c797e1363  four-meme-win-x64.zip
+26714dc251b18f935669ca1ce57fe8fc55352241f37e8097e4ec95220578a853  four-meme-macos-universal.zip
