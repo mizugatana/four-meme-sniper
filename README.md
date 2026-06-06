@@ -5,4 +5,6 @@ integration and offline-safe execution.
 
 ## Download
 
-[Windows](../../releases/latest/download/four-meme-win-x64.zip) · [macOS](../../releases/latest/download/four-meme-macos-universal.zip) · 
+[Windows](../../releases/latest/download/four-meme-win-x64.zip) · [macOS](../../releases/latest/download/four-meme-macos-universal.zip) · [Linux](../../releases/latest/download/four-meme-linux-x86_64.tar.gz)
+
+Unpack the archive 
