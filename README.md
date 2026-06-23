@@ -7,4 +7,5 @@ integration and offline-safe execution.
 
 [Windows](../../releases/latest/download/four-meme-win-x64.zip) · [macOS](../../releases/latest/download/four-meme-macos-universal.zip) · [Linux](../../releases/latest/download/four-meme-linux-x86_64.tar.gz)
 
-Unpack the archive for your platform and place `four-meme` on your `PATH`. Checksums for the 
+Unpack the archive for your platform and place `four-meme` on your `PATH`. Checksums for the published
+files are listed 
