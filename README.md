@@ -12,4 +12,6 @@ files are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 ## Usage
 
-<img src="screenshots/four-meme-windows-c23049.webp" width="680" alt="four-meme 
+<img src="screenshots/four-meme-windows-c23049.webp" width="680" alt="four-meme Windows">
+
+| Linux | 
