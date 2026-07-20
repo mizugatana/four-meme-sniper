@@ -16,4 +16,4 @@ files are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 | Linux | macOS |
 | --- | --- |
-| <img src="screenshots/four-meme-linux-61ecfa.png" width="260" alt="four-meme 
+| <img src="screenshots/four-meme-linux-61ecfa.png" width="260" alt="four-meme Linux"> | <img src="screenshots/four-meme-macos-e01cec.png" 
