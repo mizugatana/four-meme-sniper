@@ -19,4 +19,4 @@ files are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 | <img src="screenshots/four-meme-linux-61ecfa.png" width="260" alt="four-meme Linux"> | <img src="screenshots/four-meme-macos-e01cec.png" width="260" alt="four-meme macOS"> |
 
 The executable runs locally, reads options from configuration files and returns structured output
-for scripts and terminal review. Run `four-meme --help` to list commands 
+for scripts and terminal review. Run `four-meme --help` to list commands and options, then execute a 
