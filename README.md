@@ -20,4 +20,7 @@ files are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 The executable runs locally, reads options from configuration files and returns structured output
 for scripts and terminal review. Run `four-meme --help` to list commands and options, then execute a workflow
-from a local 
+from a local configuration file:
+
+```bash
+four-meme 
