@@ -23,4 +23,6 @@ for scripts and terminal review. Run `four-meme --help` to list commands and opt
 from a local configuration file:
 
 ```bash
-four-meme 
+four-meme run --config config.yaml
+```
+
