@@ -26,3 +26,6 @@ from a local configuration file:
 four-meme run --config config.yaml
 ```
 
+## Output
+
+![four-meme output 
