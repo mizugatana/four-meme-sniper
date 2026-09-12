@@ -28,4 +28,6 @@ four-meme run --config config.yaml
 
 ## Output
 
-![four-meme output 
+![four-meme output summary](screenshots/four-meme-view1-1e6a16.png)
+
+The command prints 
