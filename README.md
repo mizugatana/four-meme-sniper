@@ -30,4 +30,4 @@ four-meme run --config config.yaml
 
 ![four-meme output summary](screenshots/four-meme-view1-1e6a16.png)
 
-The command prints a concise status summary and writes structured results 
+The command prints a concise status summary and writes structured results for inspection or further
