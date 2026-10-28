@@ -35,4 +35,4 @@ processing. Check the exit status before consuming output files in scripts or sc
 
 ## Limitations
 
-- Requires local configuration 
+- Requires local configuration and input files prepared 
