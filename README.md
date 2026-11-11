@@ -35,4 +35,5 @@ processing. Check the exit status before consuming output files in scripts or sc
 
 ## Limitations
 
-- Requires local configuration and input files prepared 
+- Requires local configuration and input files prepared by the operator.
+- 
