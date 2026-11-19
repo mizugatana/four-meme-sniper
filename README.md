@@ -36,4 +36,4 @@ processing. Check the exit status before consuming output files in scripts or sc
 ## Limitations
 
 - Requires local configuration and input files prepared by the operator.
-- Command flags and output 
+- Command flags and output fields follow the bundled 
