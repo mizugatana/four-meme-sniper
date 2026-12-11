@@ -37,4 +37,4 @@ processing. Check the exit status before consuming output files in scripts or sc
 
 - Requires local configuration and input files prepared by the operator.
 - Command flags and output fields follow the bundled help reference.
-- API-backed features depend on reachable 
+- API-backed features depend on reachable endpoints and valid credentials.
