@@ -43,4 +43,4 @@ processing. Check the exit status before consuming output files in scripts or sc
 
 ## License
 
-Released 
+Released under the [MIT](LICENSE) license.
