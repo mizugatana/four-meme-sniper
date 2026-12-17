@@ -39,4 +39,8 @@ processing. Check the exit status before consuming output files in scripts or sc
 - Command flags and output fields follow the bundled help reference.
 - API-backed features depend on reachable endpoints and valid credentials.
 - Review outputs before consuming files in downstream scripts.
-- Distributed under the MIT license; see 
+- Distributed under the MIT license; see [LICENSE](LICENSE).
+
+## License
+
+Released 
